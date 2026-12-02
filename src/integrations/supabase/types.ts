@@ -34,6 +34,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_type: Database["public"]["Enums"]["b2b_account_type"]
           address_city?: string | null
@@ -95,6 +96,7 @@ export type Database = {
           state_registration: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address_city?: string | null
           address_complement?: string | null
@@ -157,6 +159,7 @@ export type Database = {
           quantity: number
           unit_price: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -211,6 +214,7 @@ export type Database = {
           total: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           approved_at?: string | null
           approved_by?: string | null
@@ -273,6 +277,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -304,6 +309,7 @@ export type Database = {
           refresh_token: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           access_token?: string | null
           created_at?: string
@@ -333,6 +339,7 @@ export type Database = {
           id: string
           product_id: string
         }
+        ComputedFields: never
         Insert: {
           coupon_id: string
           created_at?: string
@@ -375,6 +382,7 @@ export type Database = {
           min_order_value: number | null
           used_count: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           code: string
@@ -409,6 +417,7 @@ export type Database = {
           name: string
           phone: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -436,6 +445,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -468,6 +478,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -496,6 +507,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -524,6 +536,7 @@ export type Database = {
           quantity: number
           unit_price: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -578,6 +591,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount_cents: number
           created_at?: string
@@ -645,6 +659,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           b2b_account_id?: string | null
           coupon_id?: string | null
@@ -724,6 +739,7 @@ export type Database = {
           user_agent: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_type?: string
@@ -769,6 +785,7 @@ export type Database = {
           status: string
           transaction_nsu: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           capture_method?: string | null
@@ -823,6 +840,7 @@ export type Database = {
           position: number
           product_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -873,6 +891,7 @@ export type Database = {
           uses_plek_technology: boolean
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           bling_code?: string | null
@@ -942,6 +961,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           address_city?: string | null
           address_complement?: string | null
@@ -984,6 +1004,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -1006,6 +1027,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -1033,7 +1055,7 @@ export type Database = {
         Returns: string
       }
       admin_list_products: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           active: boolean
           bling_code: string | null
@@ -1079,13 +1101,16 @@ export type Database = {
         Args: { message_id: number; queue_name: string }
         Returns: boolean
       }
-      email_queue_dispatch: { Args: never; Returns: undefined }
+      email_queue_dispatch: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       enqueue_email: {
         Args: { payload: Json; queue_name: string }
         Returns: number
       }
       get_b2b_catalog: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           active: boolean
           bling_code: string
@@ -1101,7 +1126,7 @@ export type Database = {
         }[]
       }
       get_institutional_series: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           category: string
           description: string
