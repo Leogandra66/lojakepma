@@ -29,6 +29,13 @@
       "when": 1794604720373,
       "tag": "0003_tighten_permissive_policies",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796309027266,
+      "tag": "0004_admin_update_b2b_order",
+      "breakpoints": true
     }
   ]
 }

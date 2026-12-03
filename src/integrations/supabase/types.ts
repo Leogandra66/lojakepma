@@ -1088,6 +1088,16 @@ export type Database = {
           isSetofReturn: true
         }
       }
+      admin_update_b2b_order: {
+        Args: {
+          _client_id: string
+          _items: Json
+          _notes: string
+          _order_id: string
+          _payment_term_id: string
+        }
+        Returns: undefined
+      }
       create_b2b_order: {
         Args: {
           _client_id: string
