@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { ShoppingCart, User, LogOut } from "lucide-react";
+import { ShoppingCart, User, LogOut, Shield } from "lucide-react";
+import { useAdmin } from "@/hooks/useAdmin";
 import { useAuth } from "@/hooks/useAuth";
 import { useCart } from "@/hooks/useCart";
 import kepmaLogo from "@/assets/kepma-logo.webp";
@@ -8,6 +9,7 @@ import { Button } from "@/components/ui/button";
 export default function Header() {
   const { user, signOut } = useAuth();
   const { totalItems } = useCart();
+  const { isAdmin } = useAdmin();
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -45,12 +47,20 @@ export default function Header() {
 
           {user ? (
             <div className="flex items-center gap-1">
-              <Link to="/minha-conta">
-                <Button variant="ghost" size="icon">
+              {isAdmin && (
+                <Link to="/admin">
+                  <Button variant="outline" size="sm" className="gap-1 font-body text-sm">
+                    <Shield className="h-4 w-4" />
+                    Painel Admin
+                  </Button>
+                </Link>
+              )}
+              <Link to="/minha-conta" title={`Conectado como ${user.email}`}>
+                <Button variant="ghost" size="icon" aria-label={`Minha conta (${user.email})`}>
                   <User className="h-5 w-5" />
                 </Button>
               </Link>
-              <Button variant="ghost" size="icon" onClick={signOut}>
+              <Button variant="ghost" size="icon" onClick={signOut} title="Sair" aria-label="Sair">
                 <LogOut className="h-5 w-5" />
               </Button>
             </div>

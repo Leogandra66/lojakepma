@@ -16,7 +16,7 @@ export default function Auth() {
   const [password, setPassword] = useState("");
   const [fullName, setFullName] = useState("");
   const [loading, setLoading] = useState(false);
-  const { signIn, signUp } = useAuth();
+  const { signIn, signUp, user, signOut } = useAuth();
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const redirect = searchParams.get("redirect") || "/";
@@ -51,6 +51,16 @@ export default function Auth() {
               {isLogin ? "Entrar" : "Criar Conta"}
             </h1>
           </div>
+
+          {user && (
+            <div className="rounded-md border border-border bg-muted/40 p-3 text-sm space-y-2">
+              <p>Este navegador já está conectado como <strong>{user.email}</strong>.</p>
+              <div className="flex gap-2">
+                <Button type="button" size="sm" variant="outline" onClick={() => navigate(redirect)}>Continuar</Button>
+                <Button type="button" size="sm" variant="ghost" onClick={() => signOut()}>Entrar com outra conta</Button>
+              </div>
+            </div>
+          )}
 
           <form onSubmit={handleSubmit} className="space-y-4">
             {!isLogin && (
