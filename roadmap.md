@@ -3,6 +3,7 @@
 ## Correção da edição B2B
 - [x] Corrigir consulta do catálogo e preservar os dados dos itens na edição
 - [x] Validar a correção com testes e acesso administrativo
+- [x] Adicionar botão Baixar PDF nos pedidos B2B do painel administrativo
 
 ## Concluído
 - [x] Criar a página institucional NC Neck com o texto e as quatro imagens enviadas
