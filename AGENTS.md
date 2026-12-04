@@ -13,3 +13,4 @@
 - B2B order PDFs are generated locally from saved order snapshots; no external document service or recalculation of historical prices is allowed.
 - The public product integration endpoint exposes B2B price, Bling SKU, GTIN, gross package weight and dimensions only for active products with a registered GTIN; its explicit server-side projection must not broaden direct public table access.- B2B order approval is commercial only; Bling is the sole source of stock, so approval never changes `products.stock_quantity`.
 - Admin B2B order edits go through `admin_update_b2b_order`, only while status is `aguardando_aprovacao`, re-deriving prices server-side with the same MG/14% rule; never edit order rows directly.
+- Admin B2B editing loads its catalogue through `admin_list_products` and displays saved item snapshots while loading or on failure; direct wholesale-column reads are restricted, and saving requires a valid loaded catalogue.

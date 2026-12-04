@@ -1,5 +1,9 @@
 # Roadmap
 
+## Correção da edição B2B
+- [x] Corrigir consulta do catálogo e preservar os dados dos itens na edição
+- [x] Validar a correção com testes e acesso administrativo
+
 ## Concluído
 - [x] Criar a página institucional NC Neck com o texto e as quatro imagens enviadas
 - [x] Adicionar o acesso NC Neck ao menu institucional e validar em computador e celular
