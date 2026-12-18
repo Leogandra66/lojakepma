@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import kepmaLogo from "@/assets/kepma-logo.webp";
+import SocialLinks from "@/components/SocialLinks";
 
 export default function Footer() {
   return (
@@ -28,6 +29,7 @@ export default function Footer() {
             Kepma USA
           </a>
         </nav>
+        <SocialLinks className="text-sm text-muted-foreground" />
         <p className="text-sm text-muted-foreground">
           © {new Date().getFullYear()} Kepma. Todos os direitos reservados.
         </p>
