@@ -2,8 +2,8 @@
 
 ## Redes sociais no institucional e na loja B2C
 - [x] Inserir Instagram @kepmabrasil nos dois rodapés
-- [ ] Inserir YouTube — aguarda o link oficial do canal informado pelo usuário
-- [ ] Inserir TikTok — aguarda o link oficial do perfil informado pelo usuário
+- [x] Inserir YouTube @KepmaBrasil-yn7mn nos dois rodapés
+- [x] Inserir TikTok @kepma.brasil nos dois rodapés
 
 ## Correção da edição B2B
 - [x] Corrigir consulta do catálogo e preservar os dados dos itens na edição
