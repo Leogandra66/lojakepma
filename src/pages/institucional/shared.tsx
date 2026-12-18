@@ -5,6 +5,7 @@ import { ReactNode, useEffect } from "react";
 import kepmaLogo from "@/assets/kepma-logo.png.asset.json";
 import { applyGalleryCuration } from "./seriesAccessories";
 import SocialLinks from "@/components/SocialLinks";
+import OfficialSites from "@/components/OfficialSites";
 
 export const INSTITUTIONAL_VIDEO_ID = "TABwoa5Gdh8";
 export const slugify = (s: string) =>
@@ -71,6 +72,7 @@ export function InstitutionalLayout({ children, title }: { children: ReactNode; 
       </header>
       <main className="pt-24 md:pt-16">{children}</main>
       <footer className="border-t border-background/10 py-10 text-center text-sm text-background/50">
+        <OfficialSites className="mb-4 text-background/70" />
         <SocialLinks className="mb-4 text-background/70" />
         © {new Date().getFullYear()} Kepma Brasil · <a href="https://loja.kepmabrasil.com.br" className="underline">Loja oficial</a>
       </footer>

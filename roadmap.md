@@ -59,3 +59,6 @@
 - [x] Complementar a especificação Braço com o braço parafusado NC em todas as séries do institucional
 - [x] Curar a descrição da série F0 Pro no institucional com a ficha técnica enviada
 - [x] Exibir o vídeo do Bilibili da página DAS somente no computador
+
+- [x] Adicionar links de Instagram, YouTube e TikTok nos rodapés do institucional e da loja B2C
+- [x] Adicionar os sites oficiais kepmausa.com e kepmaguitar.com nos rodapés do institucional e da loja B2C

@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import kepmaLogo from "@/assets/kepma-logo.webp";
 import SocialLinks from "@/components/SocialLinks";
+import OfficialSites from "@/components/OfficialSites";
 
 export default function Footer() {
   return (
@@ -20,15 +21,8 @@ export default function Footer() {
           <Link to="/conheca-a-fabrica" className="text-muted-foreground hover:text-foreground transition-colors">
             Conheça a fábrica
           </Link>
-          <a
-            href="https://www.kepmausa.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-foreground transition-colors"
-          >
-            Kepma USA
-          </a>
         </nav>
+        <OfficialSites className="text-sm text-muted-foreground" />
         <SocialLinks className="text-sm text-muted-foreground" />
         <p className="text-sm text-muted-foreground">
           © {new Date().getFullYear()} Kepma. Todos os direitos reservados.
